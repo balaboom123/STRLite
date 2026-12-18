@@ -4,6 +4,8 @@
 <!-- Animated Header -->
 <img src="https://balaboom123-capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=STRLite&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=MAE%20pretraining%20ViT%20in%20Lightweight&descAlignY=52&descSize=18" alt="STRLite banner"/>
 
+[![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-ICCE--TW%202026-00629B?logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11652415)
+
 STRLite trains scene text recognition models in two stages: MAE pretraining for visual representation learning, followed by autoregressive decoder fine-tuning for text generation.
 
 Repository: https://github.com/balaboom123/STRLite
